@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tetrapak07/6-9-space",
+  "title": "6-9.space",
+  "description": "AI data licensing: data buyers, sellers, deals, law, news, AI training jobs. Free, no sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://6-9.space/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.6-9.space/mcp"
+    }
+  ]
+}
